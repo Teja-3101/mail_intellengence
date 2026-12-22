@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "total_emails": 360,
+  "unique_threads": 210,
+  "multi_message_threads": 91,
+  "max_thread_length": 4,
+  "sender_type_counts": {
+    "customer": 227,
+    "employee": 70,
+    "vendor": 63
+  },
+  "category_counts": {
+    "account_access": 42,
+    "complaints": 59,
+    "delivery": 49,
+    "orders": 45,
+    "payments": 57,
+    "product_issues": 45,
+    "refunds": 63
+  },
+  "priority_counts": {
+    "critical": 30,
+    "high": 128,
+    "low": 87,
+    "medium": 115
+  },
+  "ambiguous_emails": 48,
+  "duplicate_emails": 12,
+  "expected_human_review_emails": 92,
+  "emails_with_pii": 260,
+  "pii_entity_counts": {
+    "address": 37,
+    "card": 46,
+    "email": 114,
+    "phone": 139,
+    "ssn": 4
+  },
+  "emails_with_attachments": 77,
+  "flagged_attachments": 8,
+  "train_split_count": 290,
+  "test_split_count": 58
+}

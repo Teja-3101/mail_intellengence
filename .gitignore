@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+web/.env.local
+web/.env.loca
+
+# Python virtual environment & caches
+api/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Node.js & Next.js build outputs
+web/node_modules/
+node_modules/
+web/.next/
+web/out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local runtime spool / DB / logs
+data/spool/
+data/email_ai.db
+data/email_ai.db-journal
+data/email_ai.db-wal
+data/email_ai.db-shm
+*.log
+*.tmp
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

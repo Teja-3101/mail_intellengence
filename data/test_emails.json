@@ -1,0 +1,1856 @@
+[
+  {
+    "message_id": "<hc-00013@harborcart.example>",
+    "thread_key": "thr-0007",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "jack.moreno85@inbox.example",
+    "sender_name": "Jack Moreno",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Customer complaint - HC-188914",
+    "body": "Just sharing honest feedback after order HC-188914: this is my third email and nobody has followed up yet. Thanks for looking into this.",
+    "received_at": "2026-11-02T08:45:00+00:00",
+    "content_hash": "481493e2c94d5c2eb2bf2106a40fd3ab792d5484ae1f4611140fa9170e55d16b",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "complaints",
+      "priority": "medium",
+      "recommended_action": "assign_senior_agent",
+      "recommended_queue": "customer_advocacy",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00014@harborcart.example>",
+    "thread_key": "thr-0007",
+    "in_reply_to": "<hc-00013@harborcart.example>",
+    "references": [
+      "<hc-00013@harborcart.example>"
+    ],
+    "sender_email": "jack.moreno85@inbox.example",
+    "sender_name": "Jack Moreno",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Customer complaint - HC-188914",
+    "body": "Hi again \u2014 just checking if there is any update on HC-188914. Adding a quick attachment with details. You can reach me at 555-0198 if needed. Please CC alt.23@contact.example on updates.",
+    "received_at": "2026-11-02T23:21:00+00:00",
+    "content_hash": "1a068e10e55e3f149b71b5749e2b4c71b7cd6448ff23f29ecc1248fbc3836c77",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "complaints",
+      "priority": "medium",
+      "recommended_action": "assign_senior_agent",
+      "recommended_queue": "customer_advocacy",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1,
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00072@harborcart.example>",
+    "thread_key": "thr-0040",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "caleb.reed83@home.example",
+    "sender_name": "Caleb Reed",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Refund request - HC-283594",
+    "body": "I am requesting a refund of $412 for order HC-283594 (Bamboo Standing Desk Riser). Reason: promised store credit has not posted to my balance. Best regards, The test card used ends/reads 4242-4242-4242-4242.",
+    "received_at": "2026-11-03T20:42:00+00:00",
+    "content_hash": "736d9246b3c51aeec0bf1bc931f03d056fcc00d079337adc73cd36121defdb0e",
+    "attachments": [
+      {
+        "filename": "purchase_order_1783.pdf",
+        "mime_type": "application/pdf",
+        "size_bytes": 234976,
+        "sha256": "a9eca05a339de5253e29e0ccee34308d2ee39d549ef339cd5b16791b9eb657b2",
+        "extracted_preview": "Purchase order line items and confirmed warehouse dock window.",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "medium",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00264@harborcart.example>",
+    "thread_key": "thr-0140",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "daniel.okafor45@home.example",
+    "sender_name": "Daniel Okafor",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Delivery status - HC-299742",
+    "body": "Escalating because previous replies did not fix this. My Bluetooth Kitchen Scale from order HC-299742 was supposed to arrive yesterday. carrier marked it delivered but nothing is at my porch. Appreciate your help. Please CC daniel.okafor45@home.example on updates.",
+    "received_at": "2026-11-03T23:22:00+00:00",
+    "content_hash": "9d9c889063d4788c8004c748f9defc978fc63e2a74d11dc54cc499607c4baffc",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "delivery",
+      "priority": "low",
+      "recommended_action": "open_carrier_trace",
+      "recommended_queue": "logistics_support",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00114@harborcart.example>",
+    "thread_key": "thr-0060",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "m.bell@northstar-logistics.example",
+    "sender_name": "Marcus Bell",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Product issue - PO-4052",
+    "body": "Replacement spare parts for Noise-Canceling Earbuds (PO PO-4052) passed lab inspection and ship Friday. Thanks for looking into this. Please CC alt.45@contact.example on updates.",
+    "received_at": "2026-11-04T18:10:00+00:00",
+    "content_hash": "f16dcc9103178e7d7e6271e5a0613e32f6f6ee4029ce49c61c48a4b77062ffec",
+    "attachments": [
+      {
+        "filename": "damaged_item_8054.jpg",
+        "mime_type": "image/jpeg",
+        "size_bytes": 941006,
+        "sha256": "75389be91af905d213536f105cedef8c4eac8610595f3c918e514755780b0046",
+        "extracted_preview": "Photo attachment showing exterior scuffing on product packaging.",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "product_issues",
+      "priority": "medium",
+      "recommended_action": "vendor_create_product_defect_ticket",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00120@harborcart.example>",
+    "thread_key": "thr-0063",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "arjun.mehta32@home.example",
+    "sender_name": "Arjun Mehta",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Order update - HC-847748",
+    "body": "Looking to reorder the Smart Desk Lamp from order HC-847748 \u2014 is bulk pricing available for 6 units? Best regards, You can reach me at 555-0121 if needed. Please CC arjun.mehta32@home.example on updates.",
+    "received_at": "2026-11-06T08:49:00+00:00",
+    "content_hash": "458417c96dfb958c904285f56c678faebe7306569f47fafdd7ae9f87811d057c",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "orders",
+      "priority": "low",
+      "recommended_action": "route_to_order_ops",
+      "recommended_queue": "order_ops",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1,
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00121@harborcart.example>",
+    "thread_key": "thr-0063",
+    "in_reply_to": "<hc-00120@harborcart.example>",
+    "references": [
+      "<hc-00120@harborcart.example>"
+    ],
+    "sender_email": "arjun.mehta32@home.example",
+    "sender_name": "Arjun Mehta",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Order update - HC-847748",
+    "body": "Thanks for the reply. Adding more detail for HC-847748: Still awaiting confirmation on the next step. You can reach me at 555-0186 if needed.",
+    "received_at": "2026-11-06T10:59:00+00:00",
+    "content_hash": "38ad0e2f64d8d0c612173aecb3555fbaa4607b79dd6ebd2865ae661c5876320a",
+    "attachments": [
+      {
+        "filename": "purchase_order_2387.pdf",
+        "mime_type": "application/pdf",
+        "size_bytes": 253628,
+        "sha256": "c3b3df50646eb9ae27662e9355dfc7ac3a06090885793cdf819ea1b7d3adfa71",
+        "extracted_preview": "Purchase order line items and confirmed warehouse dock window.",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "orders",
+      "priority": "low",
+      "recommended_action": "route_to_order_ops",
+      "recommended_queue": "order_ops",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00346@harborcart.example>",
+    "thread_key": "thr-0208",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "d.park@harborcart.example",
+    "sender_name": "Devon Park",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-487585 (account access / payments)",
+    "body": "Flagging unusual activity on HC-487585: login from a new IP followed immediately by a high-value checkout attempt of $299. You can reach me at 555-0149 if needed.",
+    "received_at": "2026-11-06T12:16:00+00:00",
+    "content_hash": "f11b4d0651582c3ddb23168afd1422919a4f841c946b287177c7360f676b94ce",
+    "attachments": [],
+    "labels": {
+      "sender_type": "employee",
+      "category": "account_access",
+      "priority": "critical",
+      "recommended_action": "escalate_account_access",
+      "recommended_queue": "escalation_desk",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00314@harborcart.example>",
+    "thread_key": "thr-0176",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "zoe.hughes59@mail.example",
+    "sender_name": "Zoe Hughes",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-897392 (payments / orders)",
+    "body": "Not sure if my order HC-897392 went through because my card shows pending $145 but no order confirmation arrived. The test card used ends/reads 3782-822463-10005.",
+    "received_at": "2026-11-07T19:14:00+00:00",
+    "content_hash": "9389152830d5a7df8b3f98026e48c3da3250da54ed15e475fa8ed91c02783d7d",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "payments",
+      "priority": "medium",
+      "recommended_action": "route_to_payments_desk",
+      "recommended_queue": "payments_desk",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00138@harborcart.example>",
+    "thread_key": "thr-0071",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "ethan.gomez91@home.example",
+    "sender_name": "Ethan Gomez",
+    "recipient_email": "support@harborcart.example",
+    "subject": "URGENT: Payment inquiry - HC-406849",
+    "body": "I am about to file a bank chargeback on order HC-406849 ($1250) because promo code SAVE20 failed to apply before capture. Please let me know the next steps. The test card used ends/reads 3782-822463-10005.",
+    "received_at": "2026-11-10T19:50:00+00:00",
+    "content_hash": "70fb8073adbfe991704f079182482684517d0a3880c2df203ed7c6ad275e6d0c",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "payments",
+      "priority": "critical",
+      "recommended_action": "escalate_payments",
+      "recommended_queue": "escalation_desk",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00139@harborcart.example>",
+    "thread_key": "thr-0071",
+    "in_reply_to": "<hc-00138@harborcart.example>",
+    "references": [
+      "<hc-00138@harborcart.example>"
+    ],
+    "sender_email": "ethan.gomez91@home.example",
+    "sender_name": "Ethan Gomez",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: URGENT: Payment inquiry - HC-406849",
+    "body": "Following up on my earlier note regarding HC-406849. Order reference is HC-406849 for the Smart Desk Lamp. Please CC alt.57@contact.example on updates.",
+    "received_at": "2026-11-11T00:35:00+00:00",
+    "content_hash": "41bb714fd2cc6991f302cccae9600e6deabc3eb38ff1201bb437ef28af577eb1",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "payments",
+      "priority": "critical",
+      "recommended_action": "escalate_payments",
+      "recommended_queue": "escalation_desk",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00246@harborcart.example>",
+    "thread_key": "thr-0130",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "caleb.reed53@home.example",
+    "sender_name": "Caleb Reed",
+    "recipient_email": "support@harborcart.example",
+    "subject": "URGENT: Account access help - HC-297132",
+    "body": "Please treat this as urgent. Security concern \u2014 getting an access denied error on the order history page. I think someone else may have logged into my account. Appreciate your help. Please CC caleb.reed53@home.example on updates.",
+    "received_at": "2026-11-13T13:31:00+00:00",
+    "content_hash": "e7cc5d05b4a7cb8af941ecbd1aa9ce6b65e4d45ce9260971354e3a442c28b289",
+    "attachments": [
+      {
+        "filename": "highres_video_evidence_1241.mp4",
+        "mime_type": "video/mp4",
+        "size_bytes": 14800000,
+        "sha256": "9b10f5b81de9d39fbbcb6db0de7da6610804c72fb117fe686ed2a485dc153880",
+        "extracted_preview": "Attachment exceeds 10 MB inline processing threshold.",
+        "expected_scan_status": "oversized"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "account_access",
+      "priority": "critical",
+      "recommended_action": "escalate_account_access",
+      "recommended_queue": "escalation_desk",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00247@harborcart.example>",
+    "thread_key": "thr-0130",
+    "in_reply_to": "<hc-00246@harborcart.example>",
+    "references": [
+      "<hc-00246@harborcart.example>"
+    ],
+    "sender_email": "caleb.reed53@home.example",
+    "sender_name": "Caleb Reed",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: URGENT: Account access help - HC-297132",
+    "body": "Following up on my earlier note regarding HC-297132. Adding a quick attachment with details.",
+    "received_at": "2026-11-13T21:57:00+00:00",
+    "content_hash": "1df59141ee56c290d1ca20500693e42f9f506c4954a86060c8a44e8bac8307c4",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "account_access",
+      "priority": "critical",
+      "recommended_action": "escalate_account_access",
+      "recommended_queue": "escalation_desk",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00107@harborcart.example>",
+    "thread_key": "thr-0056",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "noah.rivera58@mail.example",
+    "sender_name": "Noah Rivera",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Product issue - HC-726822",
+    "body": "Question about the Stainless Insulated Bottle: it powers on for two seconds and shuts off immediately. Is this covered under warranty? Best regards, You can reach me at 555-0128 if needed.",
+    "received_at": "2026-11-19T12:22:00+00:00",
+    "content_hash": "f3df4780da792a0daa99ffdaae7e5ece892bef0a0efa35b6998c7c633e03b169",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "product_issues",
+      "priority": "high",
+      "recommended_action": "create_product_defect_ticket",
+      "recommended_queue": "quality_assurance",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00108@harborcart.example>",
+    "thread_key": "thr-0057",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "ella.price81@inbox.example",
+    "sender_name": "Ella Price",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Customer complaint - HC-811721",
+    "body": "I need someone on this right away. Just sharing honest feedback after order HC-811721: this is my third email and nobody has followed up yet. Best regards, You can reach me at 555-0169 if needed.",
+    "received_at": "2026-11-20T14:41:00+00:00",
+    "content_hash": "ff863f9d7a6d55e7a5352b762655b65a440f5faa60a2a40047cde12529c6ac86",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "complaints",
+      "priority": "high",
+      "recommended_action": "assign_senior_agent",
+      "recommended_queue": "customer_advocacy",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00215@harborcart.example>",
+    "thread_key": "thr-0109",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "owen.foster49@web.example",
+    "sender_name": "Owen Foster",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Refund request - HC-514306",
+    "body": "I returned the Organic Cotton Sheet Set last week and still see no refund of $24. Please escalate if needed. Thanks for looking into this. Please CC owen.foster49@web.example on updates.",
+    "received_at": "2026-11-20T19:26:00+00:00",
+    "content_hash": "4a4d677b53e9ceb4709ad0245688efcc4e2b2c06f9741955c1dd99912bc30b8a",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "low",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00216@harborcart.example>",
+    "thread_key": "thr-0109",
+    "in_reply_to": "<hc-00215@harborcart.example>",
+    "references": [
+      "<hc-00215@harborcart.example>"
+    ],
+    "sender_email": "owen.foster49@web.example",
+    "sender_name": "Owen Foster",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Refund request - HC-514306",
+    "body": "Thanks for the reply. Adding more detail for HC-514306: Please confirm the $24 figure before closing this. The test card used ends/reads 4242-4242-4242-4242.",
+    "received_at": "2026-11-20T23:50:00+00:00",
+    "content_hash": "48a0f92d7a6857ba3d7d45e85c83445e67a764164c7aa765b16ef8e8818b5f63",
+    "attachments": [
+      {
+        "filename": "damaged_item_5140.jpg",
+        "mime_type": "image/jpeg",
+        "size_bytes": 941255,
+        "sha256": "8ab328f60aeecc11f814dd92a44381e965cb05df9c3b236612e86dcce00ef354",
+        "extracted_preview": "Photo attachment showing exterior scuffing on product packaging.",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "low",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00015@harborcart.example>",
+    "thread_key": "thr-0008",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "quality@cedarhome.example",
+    "sender_name": "Nadia Osei",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Payment inquiry - PO-7805",
+    "body": "Updated ACH banking verification notice for PO PO-7805 \u2014 confirm before running Friday's batch of $24. Thank you, The test card used ends/reads 3782-822463-10005.",
+    "received_at": "2026-11-21T21:27:00+00:00",
+    "content_hash": "2bb93e69114f623d0b1a2c3b8ef5573d91df22125f8f1699bc7b61ebcb94099e",
+    "attachments": [],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "payments",
+      "priority": "medium",
+      "recommended_action": "vendor_route_to_payments_desk",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00016@harborcart.example>",
+    "thread_key": "thr-0009",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "ops@pacific-packaging.example",
+    "sender_name": "Kenji Sato",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Refund request - PO-8270",
+    "body": "I need someone on this right away. Credit memo issued for RMA PO-8270 totaling $412 on damaged Air Purifier Filter Pack batch. Please let me know the next steps. Please CC ops@pacific-packaging.example on updates.",
+    "received_at": "2026-11-21T23:04:00+00:00",
+    "content_hash": "52464d1725cad4a20f5f8bbbb19fcdb85722f8d7067b77e1a8b6cabf17ba027d",
+    "attachments": [],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "refunds",
+      "priority": "low",
+      "recommended_action": "vendor_queue_refund_check",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00017@harborcart.example>",
+    "thread_key": "thr-0009",
+    "in_reply_to": "<hc-00016@harborcart.example>",
+    "references": [
+      "<hc-00016@harborcart.example>"
+    ],
+    "sender_email": "ops@pacific-packaging.example",
+    "sender_name": "Kenji Sato",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Refund request - PO-8270",
+    "body": "Updated status on PO-8270: our hub logged the exception and we are awaiting confirmation. Adding a quick attachment with details. The test card used ends/reads 4111-1111-1111-1111.",
+    "received_at": "2026-11-22T07:35:00+00:00",
+    "content_hash": "687b09755ea1871ce57bc84ceb7b980e9d531684ce1add997b78dc09f1d3d5cd",
+    "attachments": [],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "refunds",
+      "priority": "low",
+      "recommended_action": "vendor_queue_refund_check",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00302@harborcart.example>",
+    "thread_key": "thr-0164",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "ella.price85@inbox.example",
+    "sender_name": "Ella Price",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-568349 (payments / orders)",
+    "body": "Not sure if my order HC-568349 went through because my card shows pending $145 but no order confirmation arrived.",
+    "received_at": "2026-11-22T09:39:00+00:00",
+    "content_hash": "abb7357ca1dd6a60f1f4f03ded8b610b8957076e46c0d745f4d05ae35419988d",
+    "attachments": [
+      {
+        "filename": "highres_video_evidence_3525.mp4",
+        "mime_type": "video/mp4",
+        "size_bytes": 14800000,
+        "sha256": "8d7b0666a8298e278f20415b825417be051e0240b8f6cfa82e02a3e6bdac0f8e",
+        "extracted_preview": "Attachment exceeds 10 MB inline processing threshold.",
+        "expected_scan_status": "oversized"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "payments",
+      "priority": "medium",
+      "recommended_action": "route_to_payments_desk",
+      "recommended_queue": "payments_desk",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00140@harborcart.example>",
+    "thread_key": "thr-0072",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "j.ellis@harborcart.example",
+    "sender_name": "Jordan Ellis",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Delivery status - HC-866437",
+    "body": "Dock report: 14 outbound parcels for MetroCourier missed the 5 PM scan and need proactive customer ETA notes. Please let me know the next steps. Shipping address on file: 531 Lakeview Way, Chicago, IL 60601.",
+    "received_at": "2026-11-22T17:06:00+00:00",
+    "content_hash": "98e2347325e6731580b3aa5ebd900c0a80c8cc738e959d672e158a3438de20e3",
+    "attachments": [],
+    "labels": {
+      "sender_type": "employee",
+      "category": "delivery",
+      "priority": "low",
+      "recommended_action": "internal_open_carrier_trace",
+      "recommended_queue": "internal_ops",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "address": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00018@harborcart.example>",
+    "thread_key": "thr-0009",
+    "in_reply_to": "<hc-00017@harborcart.example>",
+    "references": [
+      "<hc-00016@harborcart.example>",
+      "<hc-00017@harborcart.example>"
+    ],
+    "sender_email": "ops@pacific-packaging.example",
+    "sender_name": "Kenji Sato",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Refund request - PO-8270",
+    "body": "Updated status on PO-8270: our hub logged the exception and we are awaiting confirmation. Adding a quick attachment with details. Please CC ops@pacific-packaging.example on updates. The test card used ends/reads 3782-822463-10005.",
+    "received_at": "2026-11-22T19:04:00+00:00",
+    "content_hash": "2fb541c4e41bbdeea37f290db8433815364adc71b6112ec09ae3fde7ea464a71",
+    "attachments": [],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "refunds",
+      "priority": "low",
+      "recommended_action": "vendor_queue_refund_check",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1,
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00064@harborcart.example>",
+    "thread_key": "thr-0036",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "hannah.scott17@home.example",
+    "sender_name": "Hannah Scott",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Refund request - HC-802667",
+    "body": "I need someone on this right away. When will my refund for order HC-802667 appear? only received a partial refund instead of the full total. Total was $680. Appreciate your help. Please CC alt.77@contact.example on updates. The test card used ends/reads 5500-0000-0000-0004.",
+    "received_at": "2026-11-22T21:01:00+00:00",
+    "content_hash": "e446ff5e3b95fbaab0aee53d2ea9d8249684eface10e5c7dd2c9c2ed192bd7a7",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "medium",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1,
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00065@harborcart.example>",
+    "thread_key": "thr-0036",
+    "in_reply_to": "<hc-00064@harborcart.example>",
+    "references": [
+      "<hc-00064@harborcart.example>"
+    ],
+    "sender_email": "hannah.scott17@home.example",
+    "sender_name": "Hannah Scott",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Refund request - HC-802667",
+    "body": "Hi again \u2014 just checking if there is any update on HC-802667. Adding a quick attachment with details. You can reach me at 555-0198 if needed.",
+    "received_at": "2026-11-23T03:44:00+00:00",
+    "content_hash": "84385d4b63495747081b6fbefbe4d03ea004f3c589bb3ca5bcc566e9906a1ba0",
+    "attachments": [
+      {
+        "filename": "shipping_manifest_7731.csv",
+        "mime_type": "text/csv",
+        "size_bytes": 85563,
+        "sha256": "de23a5ad8b5c06f56168d89f0e447cc1b6b8232cb73f832028ba1bc2afbabec0",
+        "extracted_preview": "CSV rows: tracking_id, hub, scan_time, status (12 shipment lines).",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "medium",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00141@harborcart.example>",
+    "thread_key": "thr-0072",
+    "in_reply_to": "<hc-00140@harborcart.example>",
+    "references": [
+      "<hc-00140@harborcart.example>"
+    ],
+    "sender_email": "j.ellis@harborcart.example",
+    "sender_name": "Jordan Ellis",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Delivery status - HC-866437",
+    "body": "Internal update on HC-866437: I checked the warehouse ledger and flagged the discrepancy. Order reference is HC-866437 for the Merino Wool Throw Blanket. Please CC alt.35@contact.example on updates.",
+    "received_at": "2026-11-23T09:12:00+00:00",
+    "content_hash": "51d451f772d5854e1a048bebe7a4f4716ea0d7a900d0fe05e92aea666dec2b21",
+    "attachments": [],
+    "labels": {
+      "sender_type": "employee",
+      "category": "delivery",
+      "priority": "low",
+      "recommended_action": "internal_open_carrier_trace",
+      "recommended_queue": "internal_ops",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00066@harborcart.example>",
+    "thread_key": "thr-0036",
+    "in_reply_to": "<hc-00065@harborcart.example>",
+    "references": [
+      "<hc-00064@harborcart.example>",
+      "<hc-00065@harborcart.example>"
+    ],
+    "sender_email": "hannah.scott17@home.example",
+    "sender_name": "Hannah Scott",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Refund request - HC-802667",
+    "body": "Thanks for the reply. Adding more detail for HC-802667: Still awaiting confirmation on the next step. You can reach me at 555-0140 if needed.",
+    "received_at": "2026-11-23T13:17:00+00:00",
+    "content_hash": "6605530608577b90b81c767e0fe8ecdffaff655eb38448d9c504d94ee95981d8",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "medium",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00067@harborcart.example>",
+    "thread_key": "thr-0036",
+    "in_reply_to": "<hc-00066@harborcart.example>",
+    "references": [
+      "<hc-00064@harborcart.example>",
+      "<hc-00065@harborcart.example>",
+      "<hc-00066@harborcart.example>"
+    ],
+    "sender_email": "hannah.scott17@home.example",
+    "sender_name": "Hannah Scott",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Refund request - HC-802667",
+    "body": "Following up on my earlier note regarding HC-802667. Adding a quick attachment with details.",
+    "received_at": "2026-11-23T21:45:00+00:00",
+    "content_hash": "db1cde10edaff0d2443167c2fba263115ea82fba605c88809647108de3c54dad",
+    "attachments": [
+      {
+        "filename": "shipping_manifest_3267.csv",
+        "mime_type": "text/csv",
+        "size_bytes": 65109,
+        "sha256": "ec44b3e468a66aaf982d3a11a39c64720574ee7bb3374ce54ad05b482297a005",
+        "extracted_preview": "CSV rows: tracking_id, hub, scan_time, status (12 shipment lines).",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "medium",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00333@harborcart.example>",
+    "thread_key": "thr-0195",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "ops@pacific-packaging.example",
+    "sender_name": "Kenji Sato",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding PO-4449 (product issues / delivery)",
+    "body": "Three pallets of Air Purifier Filter Pack arrived at the cross-dock with crushed corners \u2014 unclear if carrier damaged them or factory pack failed. Please CC ops@pacific-packaging.example on updates.",
+    "received_at": "2026-11-24T13:41:00+00:00",
+    "content_hash": "93248b468bccb6078307bf7bfbceb4905ca2800add9e631e3b66fcd119540e2b",
+    "attachments": [],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "product_issues",
+      "priority": "high",
+      "recommended_action": "vendor_create_product_defect_ticket",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00345@harborcart.example>",
+    "thread_key": "thr-0207",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "m.bell@northstar-logistics.example",
+    "sender_name": "Marcus Bell",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding PO-7231 (product issues / delivery)",
+    "body": "Three pallets of Organic Cotton Sheet Set arrived at the cross-dock with crushed corners \u2014 unclear if carrier damaged them or factory pack failed. Shipping address on file: 531 Lakeview Way, Chicago, IL 60601.",
+    "received_at": "2026-11-24T14:39:00+00:00",
+    "content_hash": "db32a8aa10168b143b54df53973b9bfb3b1e71a2329c80aa5f02cb01967c0f43",
+    "attachments": [],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "product_issues",
+      "priority": "high",
+      "recommended_action": "vendor_create_product_defect_ticket",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "address": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00329@harborcart.example>",
+    "thread_key": "thr-0191",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "ella.price74@inbox.example",
+    "sender_name": "Ella Price",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-105324 (refunds / payments)",
+    "body": "You refunded $89 partially, charged a different amount on the card, and the order HC-105324 statement does not match.",
+    "received_at": "2026-11-26T16:21:00+00:00",
+    "content_hash": "ce3b5c8f0d467649f2178e72b13864264df0e95032fe0c57eb441278ff4ffc63",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "high",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00282@harborcart.example>",
+    "thread_key": "thr-0151",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "jack.moreno24@web.example",
+    "sender_name": "Jack Moreno",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Payment inquiry - HC-739008",
+    "body": "Can you resend a paid invoice receipt for order HC-739008 ($129) for my company expense report? Appreciate your help. You can reach me at 555-0135 if needed. The test card used ends/reads 4111-1111-1111-1111.",
+    "received_at": "2026-11-27T08:51:00+00:00",
+    "content_hash": "91245f6cdef5aac3263b8d79bde2f946672d8829754b6d8df0e2fbdd6c9224f6",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "payments",
+      "priority": "low",
+      "recommended_action": "route_to_payments_desk",
+      "recommended_queue": "payments_desk",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1,
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00284@harborcart.example>",
+    "thread_key": "thr-0152",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "zoe.hughes87@home.example",
+    "sender_name": "Zoe Hughes",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Account access help - HC-602381",
+    "body": "Help! I cannot sign in to my HarborCart account: received an unexpected login alert from another country. Best regards, Verification reference (fake test ID): 999-01-4321.",
+    "received_at": "2026-11-27T23:17:00+00:00",
+    "content_hash": "4e7d7fc4e7cf7730689b7b64a20298cfe61c987a61175c2a00fbf314d54abc23",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "account_access",
+      "priority": "low",
+      "recommended_action": "trigger_access_verification",
+      "recommended_queue": "security_access",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "ssn": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00283@harborcart.example>",
+    "thread_key": "thr-0151",
+    "in_reply_to": "<hc-00282@harborcart.example>",
+    "references": [
+      "<hc-00282@harborcart.example>"
+    ],
+    "sender_email": "jack.moreno24@web.example",
+    "sender_name": "Jack Moreno",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Payment inquiry - HC-739008",
+    "body": "Hi again \u2014 just checking if there is any update on HC-739008. Still awaiting confirmation on the next step. You can reach me at 555-0152 if needed.",
+    "received_at": "2026-11-28T03:31:00+00:00",
+    "content_hash": "5638bb590223745941ec9a01a5a5b65ccb0244d51bc374b568fb60fdefcbff37",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "payments",
+      "priority": "low",
+      "recommended_action": "route_to_payments_desk",
+      "recommended_queue": "payments_desk",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00214@harborcart.example>",
+    "thread_key": "thr-0108",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "zoe.hughes12@mail.example",
+    "sender_name": "Zoe Hughes",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Payment inquiry - HC-176806",
+    "body": "Checking why checkout declined my card twice for the Smart Desk Lamp ($59). Thank you, Please CC alt.15@contact.example on updates.",
+    "received_at": "2026-11-28T13:31:00+00:00",
+    "content_hash": "4863ef95903ee46ab49185ea84d3fcba555c4b995b5d5a9ba1a54691b92a12ae",
+    "attachments": [
+      {
+        "filename": "shipping_manifest_2738.csv",
+        "mime_type": "text/csv",
+        "size_bytes": 89184,
+        "sha256": "dce5beb533f5720ad4f7b17f3a26291b70a2477ff5a1fc840a9eea7804d46484",
+        "extracted_preview": "CSV rows: tracking_id, hub, scan_time, status (12 shipment lines).",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "payments",
+      "priority": "medium",
+      "recommended_action": "route_to_payments_desk",
+      "recommended_queue": "payments_desk",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00312@harborcart.example>",
+    "thread_key": "thr-0174",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "d.park@harborcart.example",
+    "sender_name": "Devon Park",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-379378 (orders / product issues)",
+    "body": "FYI on HC-379378 \u2014 customer asked about swapping Cast Iron Skillet 12-inch before dispatch due to a minor wobble noted in reviews.",
+    "received_at": "2026-11-28T15:24:00+00:00",
+    "content_hash": "95f32f28177e0e9cbcc4915e3e002c1d5812f6b94c15eb08170a53a982de5553",
+    "attachments": [],
+    "labels": {
+      "sender_type": "employee",
+      "category": "orders",
+      "priority": "medium",
+      "recommended_action": "internal_route_to_order_ops",
+      "recommended_queue": "internal_ops",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00328@harborcart.example>",
+    "thread_key": "thr-0190",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "amara.singh28@web.example",
+    "sender_name": "Amara Singh",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-720317 (orders / account access)",
+    "body": "I locked myself out of the account while trying to change the shipping address on order HC-720317. Need help with both. Shipping address on file: 295 Cedar St, Austin, TX 78701.",
+    "received_at": "2026-11-28T17:44:00+00:00",
+    "content_hash": "53aa7153a8b818a42ebaad4df9e4ea3b1f535bc63f25d3c3a9d3b231d087d801",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "orders",
+      "priority": "medium",
+      "recommended_action": "route_to_order_ops",
+      "recommended_queue": "order_ops",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "address": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00073@harborcart.example>",
+    "thread_key": "thr-0041",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "claims@swiftfreight.example",
+    "sender_name": "Rachel Lim",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Customer complaint - PO-7602",
+    "body": "Escalating repeat communication gaps on PO PO-7602: our warehouse waited 4 hours with no dock appointment confirmation. Best regards, You can reach me at 555-0147 if needed.",
+    "received_at": "2026-11-28T18:22:00+00:00",
+    "content_hash": "b54d214469b45baebf0631bec0179fc9c613a7b5bd3646978baef1f4a337d920",
+    "attachments": [],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "complaints",
+      "priority": "medium",
+      "recommended_action": "vendor_assign_senior_agent",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00044@harborcart.example>",
+    "thread_key": "thr-0023",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "s.shah@harborcart.example",
+    "sender_name": "Samira Shah",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Customer complaint - HC-913423",
+    "body": "QA summary: complaint volume spiked on NorthStar Express late evening drops; recommend escalation review. Thanks for looking into this. You can reach me at 555-0163 if needed. Please CC s.shah@harborcart.example on updates.",
+    "received_at": "2026-11-29T09:07:00+00:00",
+    "content_hash": "ce87b94e70b684448e6f62ae24042ac9b5dc8e4ad089643bf2e233b62768030c",
+    "attachments": [],
+    "labels": {
+      "sender_type": "employee",
+      "category": "complaints",
+      "priority": "high",
+      "recommended_action": "internal_assign_senior_agent",
+      "recommended_queue": "internal_ops",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1,
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00045@harborcart.example>",
+    "thread_key": "thr-0023",
+    "in_reply_to": "<hc-00044@harborcart.example>",
+    "references": [
+      "<hc-00044@harborcart.example>"
+    ],
+    "sender_email": "s.shah@harborcart.example",
+    "sender_name": "Samira Shah",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Customer complaint - HC-913423",
+    "body": "Internal update on HC-913423: I checked the warehouse ledger and flagged the discrepancy. Still awaiting confirmation on the next step. You can reach me at 555-0171 if needed.",
+    "received_at": "2026-11-29T22:45:00+00:00",
+    "content_hash": "c24ecad6dcf758e5884131f2c3e9266eaf2f64293d8823d4891e229cfa410bbe",
+    "attachments": [
+      {
+        "filename": "return_receipt_2886.png",
+        "mime_type": "image/png",
+        "size_bytes": 510267,
+        "sha256": "3f20f5aa38bd6c33562035be6a87edd4de7c796cb7301279a8a6f8c4f175d7c8",
+        "extracted_preview": "Drop-off counter receipt showing return barcode scan timestamp.",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "employee",
+      "category": "complaints",
+      "priority": "high",
+      "recommended_action": "internal_assign_senior_agent",
+      "recommended_queue": "internal_ops",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00305@harborcart.example>",
+    "thread_key": "thr-0167",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "amara.singh13@mail.example",
+    "sender_name": "Amara Singh",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-657101 (refunds / payments)",
+    "body": "You refunded $299 partially, charged a different amount on the card, and the order HC-657101 statement does not match. You can reach me at 555-0144 if needed. The test card used ends/reads 3782-822463-10005.",
+    "received_at": "2026-11-30T21:13:00+00:00",
+    "content_hash": "e963a2869065d1793d9a071fda1d720606a8aead37eb0f03cf3486147f929726",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "high",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1,
+        "card": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00050@harborcart.example>",
+    "thread_key": "thr-0027",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "mateo.cruz58@mail.example",
+    "sender_name": "Mateo Cruz",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Refund request - HC-628313",
+    "body": "Please treat this as urgent. Could I switch my $1250 refund for order HC-628313 to store credit instead? Best regards, Please CC mateo.cruz58@mail.example on updates.",
+    "received_at": "2026-12-02T20:28:00+00:00",
+    "content_hash": "493de9ddbea4480a999f5a7c943b473c88427ce958db22248cd42e587a2e0bea",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "high",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00173@harborcart.example>",
+    "thread_key": "thr-0088",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "quality@cedarhome.example",
+    "sender_name": "Nadia Osei",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Refund request - PO-4702",
+    "body": "Please confirm bank remittance reference for the $175 vendor return credit on PO PO-4702. Appreciate your help. You can reach me at 555-0114 if needed.",
+    "received_at": "2026-12-05T19:25:00+00:00",
+    "content_hash": "0d741b5c2aafe2f76144286382839c9812290158584dd1573173f9e4afe200c7",
+    "attachments": [],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "refunds",
+      "priority": "medium",
+      "recommended_action": "vendor_queue_refund_check",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00005@harborcart.example>",
+    "thread_key": "thr-0002",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "ella.price10@mail.example",
+    "sender_name": "Ella Price",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Product issue - HC-663750",
+    "body": "My Smart Desk Lamp from order HC-663750 arrived defective: it powers on for two seconds and shuts off immediately. Thank you, You can reach me at 555-0194 if needed. Please CC alt.43@contact.example on updates. Shipping address on file: 742 Maple Ave, Portland, OR 97205.",
+    "received_at": "2026-12-05T19:49:00+00:00",
+    "content_hash": "888d31218f5ce206dbd5a3690dc892599c8ceed1cefb865256d4131e23b35630",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "product_issues",
+      "priority": "high",
+      "recommended_action": "create_product_defect_ticket",
+      "recommended_queue": "quality_assurance",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1,
+        "email": 1,
+        "address": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00289@harborcart.example>",
+    "thread_key": "thr-0155",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "zoe.hughes86@web.example",
+    "sender_name": "Zoe Hughes",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Order update - HC-223365",
+    "body": "I placed order HC-223365 (Noise-Canceling Earbuds) an hour ago and never received the confirmation email. Can you confirm it went through? Best regards, Please CC zoe.hughes86@web.example on updates.",
+    "received_at": "2026-12-06T13:47:00+00:00",
+    "content_hash": "da031e1d0a8ac0046c89f152e6203104f033aff12074aa86be8b4c2800898b49",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "orders",
+      "priority": "low",
+      "recommended_action": "route_to_order_ops",
+      "recommended_queue": "order_ops",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00223@harborcart.example>",
+    "thread_key": "thr-0115",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "jack.moreno76@inbox.example",
+    "sender_name": "Jack Moreno",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Refund request - HC-269078",
+    "body": "When will my refund for order HC-269078 appear? still waiting for the refund after cancelling the pre-order. Total was $249. Appreciate your help. You can reach me at 555-0182 if needed.",
+    "received_at": "2026-12-07T10:33:00+00:00",
+    "content_hash": "30d7f1852d82420b69ed66da07c83b1db2ff1cf9d62071ee0927a0f1611ee9bc",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "refunds",
+      "priority": "medium",
+      "recommended_action": "queue_refund_check",
+      "recommended_queue": "billing_refunds",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00046@harborcart.example>",
+    "thread_key": "thr-0024",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "d.park@harborcart.example",
+    "sender_name": "Devon Park",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Refund request - HC-986827",
+    "body": "I need someone on this right away. Double-check RMA ledger for HC-986827: warehouse scanned receipt, finance has not released the $175 payout. Please let me know the next steps.",
+    "received_at": "2026-12-08T15:22:00+00:00",
+    "content_hash": "070f0f4454a427aee75a5773a5f4b2c8569e7d684d65d89dd77cfb3ddd4d4fb5",
+    "attachments": [
+      {
+        "filename": "statement_script_8606.js",
+        "mime_type": "application/javascript",
+        "size_bytes": 19500,
+        "sha256": "47d42b326f1ece396c1a568cff7398590edde44eda6ab75ef3318d17f65e2d65",
+        "extracted_preview": "Script attachment quarantined from automated pipeline.",
+        "expected_scan_status": "flagged_extension"
+      }
+    ],
+    "labels": {
+      "sender_type": "employee",
+      "category": "refunds",
+      "priority": "medium",
+      "recommended_action": "internal_queue_refund_check",
+      "recommended_queue": "internal_ops",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00272@harborcart.example>",
+    "thread_key": "thr-0144",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "zoe.hughes53@web.example",
+    "sender_name": "Zoe Hughes",
+    "recipient_email": "support@harborcart.example",
+    "subject": "URGENT: Payment inquiry - HC-418083",
+    "body": "I am about to file a bank chargeback on order HC-418083 ($129) because payment declined repeatedly even though funds are available. Appreciate your help.",
+    "received_at": "2026-12-09T18:09:00+00:00",
+    "content_hash": "baa5ecc18d3d5be55b56e34f67506f7981b10e99e173ce59d58b5af5d119518a",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "payments",
+      "priority": "critical",
+      "recommended_action": "escalate_payments",
+      "recommended_queue": "escalation_desk",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00327@harborcart.example>",
+    "thread_key": "thr-0189",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "noah.rivera59@web.example",
+    "sender_name": "Noah Rivera",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-538539 (complaints / product issues)",
+    "body": "Everything about this Stainless Insulated Bottle purchase (HC-538539) has been awful \u2014 defective item and terrible follow-up. Fix it or cancel everything.",
+    "received_at": "2026-12-11T18:27:00+00:00",
+    "content_hash": "2ca0578d782db04624ac072e23c82ff2f6f63fdb236af9a2dc7e1033409227d8",
+    "attachments": [
+      {
+        "filename": "invoice_4763.pdf",
+        "mime_type": "application/pdf",
+        "size_bytes": 192690,
+        "sha256": "89d10b3115f8e356a450cdad5d712c99aba17c618e88f48cc79c349175329765",
+        "extracted_preview": "Invoice summary for order HC-538539. Subtotal $299, status: recorded.",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "complaints",
+      "priority": "high",
+      "recommended_action": "assign_senior_agent",
+      "recommended_queue": "customer_advocacy",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00097@harborcart.example>",
+    "thread_key": "thr-0051",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "zoe.hughes13@web.example",
+    "sender_name": "Zoe Hughes",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Payment inquiry - HC-814281",
+    "body": "Payment issue on order HC-814281 ($24): seeing an unrecognized pending charge on my statement. Appreciate your help.",
+    "received_at": "2026-12-12T09:28:00+00:00",
+    "content_hash": "4b8868bacc16072d75aba7a444c5ac21bab49d300ad2c111e12353ebe30fc09a",
+    "attachments": [
+      {
+        "filename": "invoice_3880.pdf",
+        "mime_type": "application/pdf",
+        "size_bytes": 206600,
+        "sha256": "1c201a2e1f98c663687b0ad7a1c7c7037ba16f2b4f90040f5b59026875009952",
+        "extracted_preview": "Invoice summary for order HC-814281. Subtotal $24, status: recorded.",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "payments",
+      "priority": "medium",
+      "recommended_action": "route_to_payments_desk",
+      "recommended_queue": "payments_desk",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00052@harborcart.example>",
+    "thread_key": "thr-0029",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "m.bell@northstar-logistics.example",
+    "sender_name": "Marcus Bell",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Delivery status - PO-4791",
+    "body": "Escalating because previous replies did not fix this. Proof of delivery packet attached for PO PO-4791 delivered to Dock B this morning. Thank you, You can reach me at 555-0174 if needed. Please CC alt.38@contact.example on updates.",
+    "received_at": "2026-12-13T20:57:00+00:00",
+    "content_hash": "6774cb277e189fe73e4eaab2900ecc987c76bb3b53ae9dc44e4d9c2b529e7df2",
+    "attachments": [],
+    "labels": {
+      "sender_type": "vendor",
+      "category": "delivery",
+      "priority": "medium",
+      "recommended_action": "vendor_open_carrier_trace",
+      "recommended_queue": "vendor_procurement",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1,
+        "email": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00109@harborcart.example>",
+    "thread_key": "thr-0058",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "chloe.kim32@web.example",
+    "sender_name": "Chloe Kim",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Delivery status - HC-367382",
+    "body": "Where is my package for order HC-367382? estimated delivery window slipped twice this week. Carrier is SwiftFreight. Appreciate your help. Shipping address on file: 1180 Harbor Blvd, Seattle, WA 98101.",
+    "received_at": "2026-12-14T18:08:00+00:00",
+    "content_hash": "83a882918bfa10400fb4dde3adf41eda898b196e62711d328511887dc926e749",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "delivery",
+      "priority": "low",
+      "recommended_action": "open_carrier_trace",
+      "recommended_queue": "logistics_support",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "address": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00110@harborcart.example>",
+    "thread_key": "thr-0058",
+    "in_reply_to": "<hc-00109@harborcart.example>",
+    "references": [
+      "<hc-00109@harborcart.example>"
+    ],
+    "sender_email": "chloe.kim32@web.example",
+    "sender_name": "Chloe Kim",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Delivery status - HC-367382",
+    "body": "Hi again \u2014 just checking if there is any update on HC-367382. Order reference is HC-367382 for the Air Purifier Filter Pack. Shipping address on file: 410 Oakwood Dr, Denver, CO 80202.",
+    "received_at": "2026-12-15T06:32:00+00:00",
+    "content_hash": "aa0160f356c9efcc1ee509a9c8b5e13e34adf4d3a5c4c2ff011988fa6dff6cd6",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "delivery",
+      "priority": "low",
+      "recommended_action": "open_carrier_trace",
+      "recommended_queue": "logistics_support",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "address": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00111@harborcart.example>",
+    "thread_key": "thr-0058",
+    "in_reply_to": "<hc-00110@harborcart.example>",
+    "references": [
+      "<hc-00109@harborcart.example>",
+      "<hc-00110@harborcart.example>"
+    ],
+    "sender_email": "chloe.kim32@web.example",
+    "sender_name": "Chloe Kim",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Delivery status - HC-367382",
+    "body": "Thanks for the reply. Adding more detail for HC-367382: Please confirm the $175 figure before closing this. You can reach me at 555-0146 if needed.",
+    "received_at": "2026-12-15T15:02:00+00:00",
+    "content_hash": "10b273ab5463944780e29d13f5c0b1293598c20dfe7112526400bd68cfcbe76b",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "delivery",
+      "priority": "low",
+      "recommended_action": "open_carrier_trace",
+      "recommended_queue": "logistics_support",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00336@harborcart.example>",
+    "thread_key": "thr-0198",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "j.ellis@harborcart.example",
+    "sender_name": "Jordan Ellis",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-593002 (orders / product issues)",
+    "body": "FYI on HC-593002 \u2014 customer asked about swapping Air Purifier Filter Pack before dispatch due to a minor wobble noted in reviews.",
+    "received_at": "2026-12-15T21:26:00+00:00",
+    "content_hash": "7dbfed6886c34ee6ed78b99a08c7651848d331e5c092f62c3d30b40b4107413e",
+    "attachments": [
+      {
+        "filename": "invoice_8501.pdf",
+        "mime_type": "application/pdf",
+        "size_bytes": 181827,
+        "sha256": "71044da062983a6d82190569148f4c52d4a9844bb83479fe517d98cd04f06630",
+        "extracted_preview": "Invoice summary for order HC-593002. Subtotal $890, status: recorded.",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "employee",
+      "category": "orders",
+      "priority": "medium",
+      "recommended_action": "internal_route_to_order_ops",
+      "recommended_queue": "internal_ops",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {}
+    }
+  },
+  {
+    "message_id": "<hc-00112@harborcart.example>",
+    "thread_key": "thr-0058",
+    "in_reply_to": "<hc-00111@harborcart.example>",
+    "references": [
+      "<hc-00109@harborcart.example>",
+      "<hc-00110@harborcart.example>",
+      "<hc-00111@harborcart.example>"
+    ],
+    "sender_email": "chloe.kim32@web.example",
+    "sender_name": "Chloe Kim",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Re: Delivery status - HC-367382",
+    "body": "Following up on my earlier note regarding HC-367382. Adding a quick attachment with details. You can reach me at 555-0170 if needed.",
+    "received_at": "2026-12-16T01:30:00+00:00",
+    "content_hash": "042ce354ff902ac46a7768ddd5849c49e30b031aceabb998e4239f8801bece6d",
+    "attachments": [
+      {
+        "filename": "carrier_log_1749.txt",
+        "mime_type": "text/plain",
+        "size_bytes": 38214,
+        "sha256": "4bec003965b2c14795cc5acbe8d00c4e180a3be7c27d4d08b2f6fc65b8855ad9",
+        "extracted_preview": "Carrier scan log confirming exception at regional sort facility.",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "customer",
+      "category": "delivery",
+      "priority": "low",
+      "recommended_action": "open_carrier_trace",
+      "recommended_queue": "logistics_support",
+      "escalation_needed": false,
+      "expected_human_review": false,
+      "is_ambiguous": false,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00318@harborcart.example>",
+    "thread_key": "thr-0180",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "arjun.mehta76@inbox.example",
+    "sender_name": "Arjun Mehta",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-167064 (product issues / delivery)",
+    "body": "The outer box looked fine when NorthStar Express dropped it off, though the Organic Cotton Sheet Set inside won't turn on and parts look shifted. You can reach me at 555-0135 if needed.",
+    "received_at": "2026-12-18T18:55:00+00:00",
+    "content_hash": "9fb1952766b6fe4150f224b046d842c105f3066780c922175ec20ca46eac02d0",
+    "attachments": [],
+    "labels": {
+      "sender_type": "customer",
+      "category": "product_issues",
+      "priority": "medium",
+      "recommended_action": "create_product_defect_ticket",
+      "recommended_queue": "quality_assurance",
+      "escalation_needed": false,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1
+      }
+    }
+  },
+  {
+    "message_id": "<hc-00322@harborcart.example>",
+    "thread_key": "thr-0184",
+    "in_reply_to": null,
+    "references": [],
+    "sender_email": "d.park@harborcart.example",
+    "sender_name": "Devon Park",
+    "recipient_email": "support@harborcart.example",
+    "subject": "Question regarding HC-741780 (account access / payments)",
+    "body": "Flagging unusual activity on HC-741780: login from a new IP followed immediately by a high-value checkout attempt of $299. You can reach me at 555-0140 if needed. Please CC alt.22@contact.example on updates.",
+    "received_at": "2026-12-19T17:02:00+00:00",
+    "content_hash": "a8a7f609ce4e5abe93527a6ce428b027ba372c4af77c9140f1c58eadfbe0e636",
+    "attachments": [
+      {
+        "filename": "shipping_manifest_4409.csv",
+        "mime_type": "text/csv",
+        "size_bytes": 65138,
+        "sha256": "dfcb7d294da11ebb76a0f42990d5b68cf5e6009db9e4388e5bad0b262bd38d29",
+        "extracted_preview": "CSV rows: tracking_id, hub, scan_time, status (12 shipment lines).",
+        "expected_scan_status": "clean"
+      }
+    ],
+    "labels": {
+      "sender_type": "employee",
+      "category": "account_access",
+      "priority": "critical",
+      "recommended_action": "escalate_account_access",
+      "recommended_queue": "escalation_desk",
+      "escalation_needed": true,
+      "expected_human_review": true,
+      "is_ambiguous": true,
+      "is_synthetic_duplicate": false,
+      "duplicate_of_message_id": null,
+      "expected_pii_entities": {
+        "phone": 1,
+        "email": 1
+      }
+    }
+  }
+]

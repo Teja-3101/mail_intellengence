@@ -1,0 +1,43 @@
+{
+  "model_version": "hybrid-tfidf-lr-v1",
+  "trained_at": "2026-12-22T14:05:42.154338+00:00",
+  "train_count": 290,
+  "test_count": 58,
+  "targets": {
+    "sender_type": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "test_count": 58,
+      "classes": [
+        "customer",
+        "employee",
+        "vendor"
+      ]
+    },
+    "category": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "test_count": 58,
+      "classes": [
+        "account_access",
+        "complaints",
+        "delivery",
+        "orders",
+        "payments",
+        "product_issues",
+        "refunds"
+      ]
+    },
+    "priority": {
+      "accuracy": 0.5862,
+      "macro_f1": 0.6346,
+      "test_count": 58,
+      "classes": [
+        "critical",
+        "high",
+        "low",
+        "medium"
+      ]
+    }
+  }
+}
