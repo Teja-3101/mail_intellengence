@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: email-intelligence-api
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install --upgrade pip && pip install -r api/requirements.txt
+    startCommand: uvicorn app.main:app --app-dir api --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/stack
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: AUTO_SEED_ON_STARTUP
+        value: "true"
+      - key: CORS_ORIGINS
+        value: http://localhost:3000
+      - key: CONFIDENCE_THRESHOLD
+        value: "0.75"
+      - key: LATENCY_BUDGET_MS
+        value: "2000"

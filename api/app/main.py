@@ -8,6 +8,7 @@ Endpoints included at this stage:
 from __future__ import annotations
 
 import json
+import os
 from typing import Any
 
 from fastapi import FastAPI
@@ -18,10 +19,10 @@ from .config import BASE_DIR, settings
 from .enums import EmailCategory, PriorityLevel, SenderType
 from .routers.normalize import router as normalize_router
 from .routers.receive import router as receive_router
-from .routers.system import router as system_router
+from .routers.system import get_store, router as system_router
 
 app = FastAPI(
-    title="HarborCart Email Intelligence API",
+    title="EMAIL INTELLIGENCE API",
     version="0.1.0",
     description=(
         "Customer-support inbox processing API for a mid-sized e-commerce company. "
@@ -29,13 +30,41 @@ app = FastAPI(
     ),
 )
 
+_default_origins = "http://localhost:3000,http://127.0.0.1:3000"
+_cors_origins = [
+    o.strip()
+    for o in os.getenv("CORS_ORIGINS", _default_origins).split(",")
+    if o.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    allow_origins=_cors_origins,
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.on_event("startup")
+def auto_seed_if_empty() -> None:
+    """Populate demo SQLite DB on fresh cloud deployments so Dashboard isn't blank."""
+    if os.getenv("AUTO_SEED_ON_STARTUP", "true").lower() not in ("1", "true", "yes"):
+        return
+    try:
+        store = get_store()
+        if store.email_count() == 0:
+            sample_path = BASE_DIR / "data" / "sample_emails.json"
+            if sample_path.exists():
+                from .pipeline import process_email_pipeline
+
+                samples = json.loads(sample_path.read_text(encoding="utf-8"))
+                for item in samples:
+                    process_email_pipeline(item, store, source_channel="sample_seed")
+    except Exception:
+        # Never block API startup if seeding encounters a transient issue.
+        pass
 
 app.include_router(receive_router)
 app.include_router(normalize_router)
